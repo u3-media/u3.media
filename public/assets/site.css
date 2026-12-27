@@ -207,53 +207,89 @@ main.page {
 }
 
 /* games */
+main.page.wide {
+  max-width: 64rem;
+}
+
 .games {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1.25rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.games a {
+.games .game {
   display: flex;
-  align-items: flex-end;
-  min-height: 8rem;
-  padding: 1.25rem;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
   border-radius: 18px;
-  font-size: 1.35rem;
-  font-weight: 900;
-  letter-spacing: -0.01em;
   text-decoration: none;
   color: var(--navy-800);
+  background: var(--coral);
   box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
   transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
 }
 
-.games a:hover,
-.games a:focus-visible {
+.games a.game:hover,
+.games a.game:focus-visible {
   transform: translateY(-4px) rotate(-1deg);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
   color: var(--navy-800);
   outline: none;
 }
 
-.games li:nth-child(4n + 1) a {
-  background: var(--coral);
+.games .shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: var(--navy-900);
 }
 
-.games li:nth-child(4n + 2) a {
+.games .info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.9rem 1.15rem 1.05rem;
+}
+
+.games .title {
+  font-size: 1.35rem;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+}
+
+.games .by {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.games li:nth-child(4n + 2) .game {
   background: var(--yellow);
 }
 
-.games li:nth-child(4n + 3) a {
+.games li:nth-child(4n + 3) .game {
   background: var(--violet);
   color: var(--white);
 }
 
-.games li:nth-child(4n + 4) a {
+.games li:nth-child(4n + 4) .game {
   background: var(--green);
+}
+
+.games li.not-live .game {
+  background: var(--navy-600);
+  color: var(--text-dim);
+  box-shadow: none;
+  border: 2px dashed var(--navy-500);
+}
+
+.games .shot-empty {
+  background: repeating-linear-gradient(135deg, var(--navy-800) 0 14px, var(--navy-700) 14px 28px);
 }
 
 footer.site {
