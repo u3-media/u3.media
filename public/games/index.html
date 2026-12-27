@@ -1,36 +1,41 @@
-<html style="height: 100%;">
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Games - U3 Media</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="alternate icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        body {
+            --bg: url("/assets/bg/u3-bg-0004.webp");
+        }
+    </style>
 </head>
 
-<body class="h-screen" style="background-color: #0B2642">
-    <div id="ui-container" class="h-auto min-h-screen flex justify-center items-center">
-        <div class="flex flex-col items-center justify-center">
-            <h1 class="mb-8 text-2xl text-white">Games</h1>
-            <ul class="flex gap-4 flex-wrap">
-                <li><a class="bg-white px-8 py-5 rounded-xl shadow-lg hover:bg-gray-100 text-center"
-                        href="gopong/index.html">GoPong</a>
-                </li>
-                <li>
-                    <a class="bg-white px-8 py-5 rounded-xl shadow-lg hover:bg-gray-100 text-center"
-                        href="smurfclicker/index.html">SmurfClicker</a>
-                </li>
-                <li>
-                    <a class="bg-white px-8 py-5 rounded-xl shadow-lg hover:bg-gray-100 text-center"
-                        href="https://l975vs-5000.csb.app/">GemClicker</a>
-                </li>
-                <li>
-                    <a class="bg-white px-8 py-5 rounded-xl shadow-lg hover:bg-gray-100 text-center"
-                        href="https://u3-media.github.io/grabby/">Grabby</a>
-                </li>
+<body>
+    <header class="topbar">
+        <a class="home-link" href="/"><img src="/assets/u3-mark.svg" alt="U3 Media home"></a>
+        <nav aria-label="Main">
+            <ul class="nav">
+            <li><a href="/games/" aria-current="page">Games</a></li>
+            <li><a href="https://github.com/u3-media" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/about/">About</a></li>
             </ul>
-        </div>
-    </div>
+        </nav>
+    </header>
+    <main class="page">
+        <h1>Games</h1>
+        <ul class="games">
+            <li><a href="/games/gopong/">GoPong</a></li>
+            <li><a href="/games/smurfclicker/">SmurfClicker</a></li>
+            <li><a href="https://l975vs-5000.csb.app/">GemClicker</a></li>
+            <li><a href="https://u3-media.github.io/grabby/">Grabby</a></li>
+        </ul>
+    </main>
 </body>
 
 </html>

@@ -1,25 +1,42 @@
-<html style="height: 100%;">
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>About - U3 Media</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="alternate icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        body {
+            --bg: url("/assets/bg/u3-bg-0002.webp");
+        }
+    </style>
 </head>
 
-<body class="bg-gray-100 h-screen text-white" style="background-color: #0B2642">
-    <div id="ui-container" class="h-screen flex flex-col justify-center items-start px-8 mx-auto"
-        style="max-width: 400px">
-        <h1 class="text-3xl">About</h1>
-        <p>
-            Official website for U3 Media.
-            <br />
-            <br />
-            <b>Organization number:</b> NO998402891<br />
-            <b>Contact email:</b> <a href="mailto:support@u3.media" class="text-blue-200">support@u3.media</a>
-        </p>
-    </div>
+<body>
+    <header class="topbar">
+        <a class="home-link" href="/"><img src="/assets/u3-mark.svg" alt="U3 Media home"></a>
+        <nav aria-label="Main">
+            <ul class="nav">
+            <li><a href="/games/">Games</a></li>
+            <li><a href="https://github.com/u3-media" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/about/" aria-current="page">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page">
+        <h1>About</h1>
+        <p>Official website for U3 Media.</p>
+        <dl class="facts">
+            <dt>Organization number</dt>
+            <dd>NO998402891</dd>
+            <dt>Contact email</dt>
+            <dd><a href="mailto:support@u3.media">support@u3.media</a></dd>
+        </dl>
+    </main>
 </body>
 
 </html>

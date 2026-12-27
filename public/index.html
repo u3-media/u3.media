@@ -1,41 +1,32 @@
-<html style="height: 100%;">
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>U3 Media</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="alternate icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/assets/site.css">
     <style>
-        .navbutton {
-            color: #eee;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1.5rem;
-            transition: all 0.2s ease-out;
-        }
-
-        .navbutton:hover {
-            color: #53a1f5;
+        body {
+            --bg: url("/assets/bg/u3-bg-0000.webp");
         }
     </style>
 </head>
 
-<body class="bg-gray-100 h-screen" style="background-color: #0B2642">
-    <div id="ui-container" class="h-auto min-h-screen grid justify-center items-center">
-        <div>
-            <header class="flex flex-col items-center"><img src="./logo.png" alt="abstract" class="h-40 object-cover">
-            </header>
-            <nav class="text-xl mt-8">
-                <ul class="flex space-x-4">
-                    <li><a href="games/index.html" class="navbutton">Games</a></li>
-                    <li><a href="https://github.com/u3-media" target="_blank" rel="noopener noreferrer" class="navbutton">GitHub</a></li>
-                    <li><a href="privacy/index.html" class="navbutton">Privacy</a></li>
-                    <li><a href="about/index.html" class="navbutton">About</a></li>
-                </ul>
-            </nav>
-        </div>
-    </div>
+<body>
+    <main class="home">
+        <h1 style="margin:0"><img class="mark" src="/assets/u3-mark.svg" alt="U3 Media"></h1>
+        <nav aria-label="Main">
+            <ul class="nav">
+            <li><a href="/games/">Games</a></li>
+            <li><a href="https://github.com/u3-media" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/about/">About</a></li>
+            </ul>
+        </nav>
+    </main>
 </body>
 
 </html>
